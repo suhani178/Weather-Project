@@ -22,9 +22,9 @@ OpenWeather API:
 https://openweathermap.org/api
 
 ## Project Structure
-WeatherApp/
+WeatherApp
 │
-├── images/
+├── images
 ├── index.html
 ├── style.css
 ├── .gitignore
