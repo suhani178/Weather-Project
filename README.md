@@ -1,4 +1,4 @@
-# Weather App 🌦️
+# Weather  Project 🌦️
 
 A responsive weather application built using HTML, CSS, and JavaScript that fetches real-time weather data using the OpenWeather API.
 
@@ -21,14 +21,16 @@ A responsive weather application built using HTML, CSS, and JavaScript that fetc
 OpenWeather API:
 https://openweathermap.org/api
 
-## Project Structure
-WeatherApp
-│
-├── images
-├── index.html
-├── style.css
-├── .gitignore
+## 📂 Project Structure
+
+```bash
+WeatherApp/
+│── images/
+│── index.html
+│── style.css
+│── .gitignore
 └── README.md
+```
 
 ## How to Run
 1. Download or clone the repository
