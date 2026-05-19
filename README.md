@@ -46,4 +46,4 @@ WeatherApp/
 - Better animations
 
 ## Author
-Suhani
+SSuhani Kumari 
