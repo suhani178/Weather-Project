@@ -7,7 +7,7 @@ A responsive weather application built using HTML, CSS, and JavaScript that fetc
 - Real-time temperature updates
 - Humidity information
 - Wind speed display
-- Dynamic weather icons
+- Dynamic weather icons according to the weather 
 - Error handling for invalid cities
 - Responsive UI design
 
