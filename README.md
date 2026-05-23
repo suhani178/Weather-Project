@@ -1,6 +1,6 @@
 # Weather  Project 🌦️
 
-A responsive weather application built using HTML, CSS, and JavaScript that fetches real-time weather data using the OpenWeather API.
+🌦️ Built a responsive weather app using HTML, CSS, and JavaScript with real-time weather updates powered by the OpenWeather API.
 
 ## Features
 - Search weather by city name
