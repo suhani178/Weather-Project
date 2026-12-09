@@ -2,7 +2,7 @@
 
 🌦️ Built a responsive weather app using HTML, CSS, and JavaScript with real-time weather updates powered by the OpenWeather API.
 
-## Features
+## Features:
 - Search weather by city name
 - Real-time temperature updates
 - Humidity information
