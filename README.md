@@ -11,17 +11,17 @@
 - Error handling for invalid cities
 - Responsive UI design
 
-## Technologies Used
+## Technologies Used:
 - HTML
 - CSS
 - JavaScript
 - OpenWeather API
 
-## API Used
+## API Used:
 OpenWeather API:
 https://openweathermap.org/api
 
-## 📂 Project Structure
+## 📂 Project Structure:
 
 ```bash
 WeatherApp/
@@ -32,18 +32,18 @@ WeatherApp/
 └── README.md
 ```
 
-## How to Run
+## How to Run:
 1. Download or clone the repository
 2. Open `index.html` in browser
 3. Enter city name
 4. View live weather data
 
-## Future Improvements
+## Future Improvements:
 - 5-day weather forecast
 - Dark/light mode
 - Search on Enter key
 - Auto-detect current location
 - Better animations
 
-## Author
+## Author:
 Suhani Kumari 
