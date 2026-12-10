@@ -45,5 +45,5 @@ WeatherApp/
 - Auto-detect current location
 - Better animations
 
-## Author:
+## Author name:
 Suhani Kumari 
