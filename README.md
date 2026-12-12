@@ -1,4 +1,4 @@
-# Weather  Project 🌦️:
+# Weather  Project 🌦️
 
 🌦️ Built a responsive weather app using HTML, CSS, and JavaScript with real-time weather updates powered by the OpenWeather API.
 
